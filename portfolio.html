@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Annisa Nur Fauzi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .project-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .image-placeholder { background: #e5e7eb; display: flex; align-items: center; justify-content: center; color: #9ca3af; border: 2px dashed #d1d5db; border-radius: 0.75rem; }
+
+	@media print {
+        /* Mencegah konten proyek terpotong di tengah halaman */
+        #projects > div > div.space-y-24 > div {
+            page-break-inside: avoid;
+            break-inside: avoid;
+            padding-top: 2rem;
+        }
+        
+        /* Menyembunyikan navigasi saat di-print agar lebih bersih */
+        nav { display: none; }
+        
+        /* Memastikan warna dan gambar muncul saat di-print */
+        body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="fixed w-full z-50 glass border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tight">ANF.</span>
+            <div class="space-x-8 font-medium">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="https://github.com/cafauzi13" target="_blank" class="bg-black text-white px-4 py-2 rounded-full text-sm hover:bg-gray-800">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Annisa Nur Fauzi</h1>
+                    <h2 class="text-sm font-semibold tracking-widest text-blue-600 uppercase mb-2">Building Human-Centric Data Solutions</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        Annisa is an Information Systems student and a passionate learner exploring the potential of AI to solve real-world problems. She focuses on building human-centric data solutions while continuously growing her technical expertise.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Aside from tech, Annisa finds purpose in leadership and social innovation, where she empowers local communities through meaningful action.
+                    </p>
+                    <div class="grid grid-cols-3 gap-4">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/1.jpeg" alt="Aktivitas 1" class="w-full h-24 object-cover rounded-xl shadow-sm border border-gray-100">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/2.JPG" alt="Aktivitas 2" class="w-full h-24 object-cover rounded-xl shadow-sm border border-gray-100">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/3.jpeg" alt="Aktivitas 3" class="w-full h-24 object-cover rounded-xl shadow-sm border border-gray-100">
+                    </div>
+                </div>
+                <div class="flex justify-center md:justify-end">
+                    <div class="relative w-64 md:w-80">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Profil.png" alt="Annisa Nur Fauzi" class="w-full h-auto object-cover rounded-2xl shadow-2xl relative z-10">
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 md:w-48 md:h-48 bg-blue-100 rounded-full -z-0"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Selected Projects</h2>
+                <p class="text-gray-500">Technical Portfolio: Machine Learning, Data Analytics, & Systems Development</p>
+            </div>
+
+            <div class="space-y-24">
+                <div class="grid md:grid-cols-2 gap-12 items-start">
+                    <div class="space-y-6">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/SIAP.png" alt="Proyek SIAP" class="w-full h-64 object-cover object-top rounded-xl shadow-md border border-gray-100">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-bold uppercase">Machine Learning & NLP</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">1. SIAP (Sistem Interview Analisis Pintar)</h3>
+                        <p class="text-gray-600 leading-relaxed">Developed during the ASAH program by Dicoding and Accenture, SIAP is an AI-powered interview assessment system designed to automate candidate evaluation and reduce recruitment subjectivity. The platform leverages advanced NLP and computer vision to analyze verbal responses and non-verbal cues, such as eye contact, providing users with objective and contextual feedback. This project transforms video recordings into detailed scorecards, empowering job seekers to refine their performance through data-driven insights.</p>
+                        <div class="text-sm font-semibold text-gray-800">Tech Stack: <span class="font-normal text-gray-500">Python, PyTorch, OpenAI Whisper, MediaPipe, Google Gemini API, Flask</span></div>
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <a href="https://huggingface.co/spaces/handraaaa95/Interview-analysis" target="_blank" class="text-blue-600 font-medium hover:underline"><i class="fas fa-external-link-alt mr-1"></i> Live Demo</a>
+                            <a href="https://youtube.com/playlist?list=PLQ6gbpB81fD2DrA5Tu2WF8h4m2zuKC_Rv&si=OACOMN5atBx3qZ3u" target="_blank" class="text-blue-600 font-medium hover:underline"><i class="fab fa-youtube mr-1"></i> Video Pitching</a>
+                            <a href="https://drive.google.com/file/d/1UjiyHBFZf_BgDxhwxsThz2Cd2gKCiIpY/view?usp=sharing" target="_blank" class="text-blue-600 font-medium hover:underline"><i class="fas fa-file-pdf mr-1"></i> User Manual</a>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Telkomsel1.png" alt="Telkomsel Dashboard 1" class="w-full h-40 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                            <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Telkomsel2.png" alt="Telkomsel Dashboard 2" class="w-full h-40 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full text-xs font-bold uppercase">Data Analytics & BI</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">2. IT Performance Dashboard - Telkomsel</h3>
+                        <p class="text-gray-600 leading-relaxed">This project involved developing a strategic decision-support system for Telkomsel by designing 16 key performance indicators (KPIs) through the IT Balanced Scorecard (IT BSC) framework. I bridged the gap between technical IT metrics and business objectives by defining indicators across four critical perspectives: Company Contribution, User Orientation, Operational Excellence, and Future Orientation. Utilizing Microsoft Power BI, I transformed these complex datasets into an interactive, real-time dashboard to facilitate data-driven strategic decision-making for management.</p>
+                        <div class="text-sm font-semibold text-gray-800">Tech Stack: <span class="font-normal text-gray-500">Power BI, SQL, Data Visualization</span></div>
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <a href="https://drive.google.com/drive/folders/1l-9tiAMGxRKLxegYAxleaaXJX4umAchz?usp=sharing" target="_blank" class="text-blue-600 font-medium hover:underline">Dashboard</a>
+                            <a href="https://drive.google.com/file/d/1as9sqFAGi1rMhQXWTXKns5tEg7wsaRq5/view?usp=drive_link" target="_blank" class="text-blue-600 font-medium hover:underline">Final Report</a>
+                            <a href="https://www.youtube.com/watch?v=P-WINH5gVWk" target="_blank" class="text-blue-600 font-medium hover:underline">Video Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="border-gray-100">
+
+                <div class="grid md:grid-cols-2 gap-16">
+                    <div class="space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/MSML1.png" alt="MLOps 1" class="w-full h-32 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                            <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/MSML2.png" alt="MLOps 2" class="w-full h-32 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-purple-50 text-purple-700 px-3 py-1 rounded-full text-xs font-bold uppercase">MLOps</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">3. End-to-End MLOps Pipeline</h3>
+                        <p class="text-gray-600 leading-relaxed text-sm">This MLOps pipeline automates the entire machine learning lifecycle, from metadata management to scalable model serving. It utilizes containerization and version control to ensure reliable deployment and reproducible workflows across different environments. The system also incorporates integrated monitoring and alerting mechanisms, enabling continuous performance tracking and efficient re-training in production.</p>
+                        <div class="text-sm font-semibold text-gray-800">Tech Stack: <span class="font-normal text-gray-500">MLflow, Docker, GitHub, Python</span></div>
+                        <a href="https://github.com/cafauzi13/Membangun-Sistem-Machine-Learning/tree/main" target="_blank" class="inline-block mt-2 text-blue-600 font-medium hover:underline"><i class="fab fa-github mr-1"></i> GitHub Repository</a>
+                    </div>
+
+                    <div class="space-y-6">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Eperpusdikbud.png" alt="E-Perpusdikbud Web App" class="w-full h-40 md:h-48 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-xs font-bold uppercase">Web Dev & UI/UX</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">4. E-Perpusdikbud Web App</h3>
+                        <p class="text-gray-600 leading-relaxed text-sm">A library management and digital book-reading platform developed using the Laravel framework. The project involved a full-cycle development process from UI/UX redesign to functional web implementation, ensuring a seamless and modern user experience for digital literacy.</p>
+                        <div class="text-sm font-semibold text-gray-800">Tech Stack: <span class="font-normal text-gray-500">Laravel, JavaScript, SQL</span></div>
+                        <div class="flex gap-4">
+                            <a href="https://drive.google.com/file/d/1XNPZnACOck8_UdmJ0rrNK2O2ruk1OFrx/view?usp=drive_link" target="_blank" class="text-blue-600 font-medium hover:underline">Critical Design</a>
+                            <a href="https://youtu.be/ouTPQ0Y6zyY?si=xLLuaJodRJ7YzWHk" target="_blank" class="text-blue-600 font-medium hover:underline">Final Presentation</a>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="border-gray-100">
+
+                <div class="max-w-3xl mx-auto text-center space-y-6">
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full text-xs font-bold uppercase">Data Engineering</span>
+                    </div>
+                    <h3 class="text-2xl font-bold">5. Data Lakehouse - Warehouse System</h3>
+                    <div class="grid grid-cols-2 gap-4 max-w-lg mx-auto">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Datalake1.png" alt="Data Lakehouse 1" class="w-full h-32 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                        <img src="https://raw.githubusercontent.com/cafauzi13/Portfolio/main/Datalake2.png" alt="Data Lakehouse 2" class="w-full h-32 object-cover object-top rounded-xl shadow-sm border border-gray-100">
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Designed and implemented a Data Lakehouse architecture for a warehouse management system, bridging the gap between raw data storage and analytical capabilities. This project demonstrates proficiency in structuring scalable data pipelines and managing efficient data storage for diagnostic analytics.</p>
+                    <div class="text-sm font-semibold text-gray-800">Tech Stack: <span class="font-normal text-gray-500">SQL, Data Modeling, Data Lakehouse Architecture</span></div>
+                    <a href="https://github.com/cafauzi13/DataLakehouse" target="_blank" class="inline-block mt-4 bg-gray-100 px-6 py-2 rounded-full font-medium hover:bg-gray-200 transition">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Interested in my work?</h2>
+            <a href="https://github.com/cafauzi13" target="_blank" class="inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-bold hover:bg-gray-200 transition duration-300">
+                <i class="fab fa-github text-xl"></i>
+                View more of my technical work on GitHub
+            </a>
+            <div class="mt-16 pt-8 border-t border-gray-800 text-gray-500 text-sm">
+                &copy; 2026 Annisa Nur Fauzi. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
